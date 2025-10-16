@@ -1,0 +1,5 @@
+{
+  "name": "iPhone Pong Classic",
+  "description": "A classic game of Pong designed to look and feel like it's being played on an iPhone. Control your paddle with the mouse and compete against the AI.",
+  "requestFramePermissions": []
+}
